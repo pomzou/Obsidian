@@ -133,12 +133,14 @@
             "id": "b003bb58fb6b29ba",
             "type": "leaf",
             "state": {
-              "type": "release-notes",
+              "type": "markdown",
               "state": {
-                "currentVersion": "1.15.1"
+                "file": "マケゲ案.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-book-up",
-              "title": "リリースノート 1.15.1"
+              "icon": "lucide-file",
+              "title": "マケゲ案"
             }
           }
         ],
@@ -307,6 +309,9 @@
   },
   "active": "b003bb58fb6b29ba",
   "lastOpenFiles": [
+    "覚え.md",
+    "マケゲ案.md",
+    "無題のファイル.md",
     "TorchlightInfinite次期スタダ計画.md",
     "設計演習/【学習記録ノート】ネットワーク・データ配置構造設計.md",
     "設計演習/【学習記録ノート】ネットワーク・データ配置構造設計（障害対策・冗長化編）.md",
@@ -316,7 +321,6 @@
     "画像/Pasted image 20260228122510.png",
     "画像/Pasted image 20260228133116.png",
     "設計演習/ネットワーク 目次.md",
-    "覚え.md",
     "ラボ/ラボ問題6まとめ.md",
     "設計演習",
     "ラボ/ラボ問題7まとめ.md",
@@ -333,12 +337,10 @@
     "ラボ/## ラボ問題 #2.md",
     "ラボ/## ラボ問題 #1.md",
     "ラボ.rar",
-    "無題のファイル.md",
     "ラボ/ラボ問題21まとめ.md",
     "ラボ/ラボ問題22まとめ.md",
     "ラボ/## ラボ問題 #4.md",
     "画像/Pasted image 20260212212855.png",
-    "ラボ演習/ラボ演習　例.md",
     "ラボ演習",
     "画像/Pasted image 20260228130500.png",
     "画像/Pasted image 20260226214647.png",
