@@ -128,9 +128,21 @@
               "icon": "lucide-file",
               "title": "TorchlightInfinite次期スタダ計画"
             }
+          },
+          {
+            "id": "b003bb58fb6b29ba",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.15.1"
+              },
+              "icon": "lucide-book-up",
+              "title": "リリースノート 1.15.1"
+            }
           }
         ],
-        "currentTab": 8
+        "currentTab": 9
       }
     ],
     "direction": "vertical"
@@ -293,7 +305,7 @@
       "graph:グラフビューを開く": false
     }
   },
-  "active": "fcd6134433b7cf27",
+  "active": "b003bb58fb6b29ba",
   "lastOpenFiles": [
     "TorchlightInfinite次期スタダ計画.md",
     "設計演習/【学習記録ノート】ネットワーク・データ配置構造設計.md",
