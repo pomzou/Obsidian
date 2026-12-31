@@ -162,9 +162,26 @@
               "icon": "lucide-file",
               "title": "マケゲ案"
             }
+          },
+          {
+            "id": "8cf0642e276ddc2b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "AFK Throne 調査・引き継ぎ.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "AFK Throne 調査・引き継ぎ"
+            }
           }
         ],
-        "currentTab": 10
+        "currentTab": 11
       }
     ],
     "direction": "vertical"
@@ -327,11 +344,12 @@
       "graph:グラフビューを開く": false
     }
   },
-  "active": "8004361046b0a117",
+  "active": "8cf0642e276ddc2b",
   "lastOpenFiles": [
+    "マケゲ案.md",
+    "AFK Throne 調査・引き継ぎ.md",
     "無題のファイル.md",
     "覚え.md",
-    "マケゲ案.md",
     "TorchlightInfinite次期スタダ計画.md",
     "設計演習/【学習記録ノート】ネットワーク・データ配置構造設計.md",
     "設計演習/【学習記録ノート】ネットワーク・データ配置構造設計（障害対策・冗長化編）.md",
@@ -359,7 +377,6 @@
     "ラボ.rar",
     "ラボ/ラボ問題21まとめ.md",
     "ラボ/ラボ問題22まとめ.md",
-    "ラボ/## ラボ問題 #4.md",
     "画像/Pasted image 20260212212855.png",
     "ラボ演習",
     "画像/Pasted image 20260228130500.png",
