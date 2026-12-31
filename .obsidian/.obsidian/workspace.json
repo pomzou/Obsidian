@@ -179,9 +179,26 @@
               "icon": "lucide-file",
               "title": "AFK Throne 調査・引き継ぎ"
             }
+          },
+          {
+            "id": "97959a4ac3f2c048",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "AFK Throne 最終結論・早見表.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "AFK Throne 最終結論・早見表"
+            }
           }
         ],
-        "currentTab": 11
+        "currentTab": 12
       }
     ],
     "direction": "vertical"
@@ -344,10 +361,11 @@
       "graph:グラフビューを開く": false
     }
   },
-  "active": "8cf0642e276ddc2b",
+  "active": "97959a4ac3f2c048",
   "lastOpenFiles": [
-    "AFK_Throne_v1.8.1_英雄天賦100点ガイド.md",
     "AFK Throne 調査・引き継ぎ.md",
+    "AFK Throne 最終結論・早見表.md",
+    "AFK_Throne_v1.8.1_英雄天賦100点ガイド.md",
     "マケゲ案.md",
     "無題のファイル.md",
     "覚え.md",
@@ -376,7 +394,6 @@
     "ラボ/## ラボ問題 #2.md",
     "ラボ/## ラボ問題 #1.md",
     "ラボ.rar",
-    "ラボ/ラボ問題21まとめ.md",
     "画像/Pasted image 20260212212855.png",
     "ラボ演習",
     "画像/Pasted image 20260228130500.png",
